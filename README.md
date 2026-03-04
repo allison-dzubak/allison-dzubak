@@ -1,16 +1,21 @@
-## Hi there 👋
+# Allison Dzubak
 
-<!--
-**allison-dzubak/allison-dzubak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Founder of [Katahdin Logic LLC](https://katahdinlogic.com) - AI and data systems for mission-driven organizations. Based in Portland, Maine.
 
-Here are some ideas to get you started:
+I build production systems: automated data pipelines, AI-powered document processing, custom dashboards, and API integrations. My clients are nonprofits, civic organizations, and purpose-driven companies that have real data problems and need working solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Ph.D. in Computational Chemistry, University of Minnesota. Former faculty at Bowdoin College.
+
+## Recent Work
+
+- **[Legislative Transparency Platform](https://app.becivicminded.com)** — Flask/PostgreSQL app with daily Congressional bill ingestion, Claude API summarization, and a public-facing civic engagement interface
+- **[Solar Energy Dashboard](https://solar.katahdinlogic.com)** — Real-time residential solar monitoring with SolarEdge API integration, net metering credit tracking, and rate plan optimization across CMP rate structures
+
+## Stack
+
+Python · Flask · PostgreSQL · SQLAlchemy · Claude API · Railway · GitHub Actions · Plotly.js · REST APIs
+
+## Links
+
+- [katahdinlogic.com](https://katahdinlogic.com)
+- [allisondzubak.com](https://allisondzubak.com)

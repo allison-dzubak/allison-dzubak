@@ -13,7 +13,7 @@ Ph.D. in Computational Chemistry, University of Minnesota. Former faculty at Bow
 
 ## Stack
 
-Python · Flask · PostgreSQL · SQLAlchemy · Claude API · Railway · GitHub Actions · Plotly.js · REST APIs
+Python · Flask · PostgreSQL · SQLAlchemy · Claude API · Railway · Netlify · GitHub Actions · Plotly.js · REST APIs
 
 ## Links
 
